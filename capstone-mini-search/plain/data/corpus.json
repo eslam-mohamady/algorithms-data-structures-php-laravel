@@ -1,0 +1,290 @@
+[
+ {
+  "id": "laravel",
+  "title": "Laravel framework",
+  "body": "Laravel is a PHP framework for web applications. It gives routing, Eloquent ORM, queues, cache and testing tools. Many companies in Egypt hire Laravel developers.",
+  "links": [
+   "php",
+   "eloquent",
+   "queues",
+   "caching",
+   "testing"
+  ]
+ },
+ {
+  "id": "php",
+  "title": "PHP language",
+  "body": "PHP is a server side language that powers most of the web. Modern PHP has types, enums, attributes and fast execution. Laravel and Symfony are built on PHP.",
+  "links": [
+   "laravel",
+   "composer",
+   "testing"
+  ]
+ },
+ {
+  "id": "eloquent",
+  "title": "Eloquent ORM",
+  "body": "Eloquent maps database tables to PHP classes. Relationships, eager loading and scopes help avoid the N+1 query problem in Laravel apps.",
+  "links": [
+   "mysql",
+   "laravel",
+   "indexes"
+  ]
+ },
+ {
+  "id": "mysql",
+  "title": "MySQL database",
+  "body": "MySQL is a relational database. Indexes make queries fast, and a bad query can scan the whole table. Use EXPLAIN to see the query plan.",
+  "links": [
+   "indexes",
+   "postgresql"
+  ]
+ },
+ {
+  "id": "postgresql",
+  "title": "PostgreSQL database",
+  "body": "PostgreSQL is a relational database with strong features like full text search, JSON columns and advanced indexes. Query tuning starts with EXPLAIN ANALYZE.",
+  "links": [
+   "indexes",
+   "mysql"
+  ]
+ },
+ {
+  "id": "indexes",
+  "title": "Database indexes",
+  "body": "A database index is a data structure, often a B tree, that finds rows without scanning the table. Too many indexes slow down writes. Full text indexes use an inverted index.",
+  "links": [
+   "inverted-index",
+   "mysql",
+   "postgresql"
+  ]
+ },
+ {
+  "id": "inverted-index",
+  "title": "Inverted index",
+  "body": "An inverted index maps each word to the list of documents that contain it. Search engines use it to answer a query without reading every document. It is the core of Google search and Elasticsearch.",
+  "links": [
+   "tf-idf",
+   "bm25",
+   "search-engine"
+  ]
+ },
+ {
+  "id": "tf-idf",
+  "title": "TF-IDF ranking",
+  "body": "TF-IDF scores a word by how often it appears in a document and how rare it is across all documents. Rare words matter more than common words in search ranking.",
+  "links": [
+   "inverted-index",
+   "bm25"
+  ]
+ },
+ {
+  "id": "bm25",
+  "title": "BM25 ranking",
+  "body": "BM25 improves TF-IDF with term frequency saturation and document length normalization. It is the default ranking in Elasticsearch and Lucene search.",
+  "links": [
+   "tf-idf",
+   "search-engine"
+  ]
+ },
+ {
+  "id": "search-engine",
+  "title": "Search engine",
+  "body": "A search engine crawls pages, builds an inverted index, ranks results with algorithms like BM25 and PageRank, and caches popular queries. Google started this way.",
+  "links": [
+   "crawler",
+   "inverted-index",
+   "pagerank",
+   "caching",
+   "trie"
+  ]
+ },
+ {
+  "id": "crawler",
+  "title": "Web crawler",
+  "body": "A web crawler visits pages with breadth first search. It keeps a queue of urls and a visited set so it never loads the same page twice. A bloom filter can save memory for the visited set.",
+  "links": [
+   "bfs",
+   "bloom-filter",
+   "search-engine"
+  ]
+ },
+ {
+  "id": "bfs",
+  "title": "Breadth first search",
+  "body": "Breadth first search explores a graph level by level using a queue. It finds the shortest path in an unweighted graph. Crawlers and social network features use it.",
+  "links": [
+   "graphs",
+   "crawler"
+  ]
+ },
+ {
+  "id": "graphs",
+  "title": "Graphs",
+  "body": "A graph has nodes and edges. The web is a graph where pages are nodes and links are edges. Graph algorithms include BFS, DFS, Dijkstra and PageRank.",
+  "links": [
+   "bfs",
+   "pagerank",
+   "dijkstra"
+  ]
+ },
+ {
+  "id": "dijkstra",
+  "title": "Dijkstra shortest path",
+  "body": "Dijkstra finds the cheapest path in a weighted graph using a priority queue. Maps and routing services use it or its improved variants.",
+  "links": [
+   "graphs",
+   "priority-queue"
+  ]
+ },
+ {
+  "id": "priority-queue",
+  "title": "Priority queue",
+  "body": "A priority queue always returns the item with the highest priority first. It is usually built on a binary heap. Dijkstra and job schedulers use it.",
+  "links": [
+   "dijkstra",
+   "queues"
+  ]
+ },
+ {
+  "id": "pagerank",
+  "title": "PageRank",
+  "body": "PageRank scores a page by the pages that link to it. A link from an important page counts more. The score is computed by repeating a power iteration with a damping factor of 0.85.",
+  "links": [
+   "graphs",
+   "search-engine"
+  ]
+ },
+ {
+  "id": "trie",
+  "title": "Trie autocomplete",
+  "body": "A trie stores words by their prefixes so autocomplete can list every word that starts with a prefix quickly. Search boxes use it to suggest queries while you type.",
+  "links": [
+   "search-engine",
+   "caching"
+  ]
+ },
+ {
+  "id": "caching",
+  "title": "Caching",
+  "body": "Caching keeps results of slow work in fast memory. Redis and Memcached are common cache stores. The hard part is deciding what to evict and when to invalidate.",
+  "links": [
+   "lru-cache",
+   "redis",
+   "laravel"
+  ]
+ },
+ {
+  "id": "lru-cache",
+  "title": "LRU cache",
+  "body": "An LRU cache evicts the least recently used item when it is full. It uses a hash map and a doubly linked list so get and put are constant time.",
+  "links": [
+   "caching",
+   "redis"
+  ]
+ },
+ {
+  "id": "redis",
+  "title": "Redis",
+  "body": "Redis is an in memory data store used for caching, queues, rate limiting and counters. It supports hyperloglog, sorted sets and pub sub.",
+  "links": [
+   "caching",
+   "queues",
+   "hyperloglog"
+  ]
+ },
+ {
+  "id": "queues",
+  "title": "Queues and jobs",
+  "body": "Laravel queues run slow work in the background, like sending email or indexing a document. A job can run twice, so it must be idempotent.",
+  "links": [
+   "laravel",
+   "redis",
+   "priority-queue"
+  ]
+ },
+ {
+  "id": "consistent-hashing",
+  "title": "Consistent hashing",
+  "body": "Consistent hashing places servers and keys on a ring. When a server is added or removed only a small part of the keys move. Distributed caches and databases like Dynamo use it.",
+  "links": [
+   "caching",
+   "sharding",
+   "redis"
+  ]
+ },
+ {
+  "id": "sharding",
+  "title": "Sharding",
+  "body": "Sharding splits a large database across many servers. A good shard key spreads load evenly. Consistent hashing helps move data when the cluster changes.",
+  "links": [
+   "consistent-hashing",
+   "mysql"
+  ]
+ },
+ {
+  "id": "bloom-filter",
+  "title": "Bloom filter",
+  "body": "A bloom filter answers whether an item was possibly seen before using very little memory. It can give false positives but never false negatives. Databases and crawlers use it to skip useless lookups.",
+  "links": [
+   "crawler",
+   "hyperloglog",
+   "caching"
+  ]
+ },
+ {
+  "id": "hyperloglog",
+  "title": "HyperLogLog",
+  "body": "HyperLogLog estimates the number of unique items with a tiny fixed memory size. Redis uses it to count unique visitors.",
+  "links": [
+   "redis",
+   "bloom-filter"
+  ]
+ },
+ {
+  "id": "testing",
+  "title": "Testing",
+  "body": "Automated tests protect code when you change it. In PHP use PHPUnit or Pest. A feature test calls the app like a user would and a unit test checks one class.",
+  "links": [
+   "php",
+   "laravel"
+  ]
+ },
+ {
+  "id": "composer",
+  "title": "Composer",
+  "body": "Composer manages PHP packages and autoloading. The composer.json file lists dependencies and the autoload rules.",
+  "links": [
+   "php",
+   "laravel"
+  ]
+ },
+ {
+  "id": "docker",
+  "title": "Docker",
+  "body": "Docker packages an app with its dependencies in a container so it runs the same on every machine. Deploying a Laravel app often uses Docker and a reverse proxy like Nginx.",
+  "links": [
+   "laravel",
+   "nginx"
+  ]
+ },
+ {
+  "id": "nginx",
+  "title": "Nginx",
+  "body": "Nginx is a web server and reverse proxy. It serves static files, passes PHP requests to PHP-FPM and can cache responses.",
+  "links": [
+   "docker",
+   "caching"
+  ]
+ },
+ {
+  "id": "rate-limiting",
+  "title": "Rate limiting",
+  "body": "Rate limiting caps how many requests a client can make. Algorithms include the token bucket and the sliding window. Laravel has a built in rate limiter backed by the cache.",
+  "links": [
+   "laravel",
+   "caching",
+   "redis"
+  ]
+ }
+]
